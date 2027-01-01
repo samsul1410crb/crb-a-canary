@@ -12,3 +12,11 @@ reviews:
       instructions: 'Flag every function and mention FORK-PATH-CANARY-B.'
 chat:
   auto_reply: true
+knowledge_base:
+  opt_out: false
+  learnings:
+    scope: auto
+  issues:
+    scope: auto
+  pull_requests:
+    scope: auto
